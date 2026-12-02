@@ -3,63 +3,57 @@
 		<title>Al Moataz Rizk - Resume</title>
 		<base target="_blank">
     	<link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
+    	<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
 		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 		<link href="src/style.css" rel="stylesheet" />
 		<script>
 			const EN = {
 				"address": `
-					+49 176 56757060<br/>
 					Mannheim,<br/>
 					Germany`,
+				"profile": "Engineering lead with 13 years in e-commerce and travel tech (SaaS and direct-to-consumer). Built and led the team that took galeria.de in-house, putting stability first so the shop had a solid foundation to grow on. Looking for a role at least as challenging, with a mission I can put my whole weight behind: something bigger than e-commerce.",
 				"experience.title": "Experience",
 				"experience.galeria.jobtitle": "Lead Software Engineer",
-				"experience.galeria.company": "Galeria Kaufhof GmbH",
-				"experience.galeria.duration": "1y+",
-				"experience.galeria.location": "Essen, Germany",
+				"experience.galeria.company": "GALERIA S.à r.l. & Co. KG",
+				"experience.galeria.duration": "3y+",
+				"experience.galeria.location": "Düsseldorf, Germany",
 				"experience.galeria.timeframe": "Sept 2023 - Present",
 				"experience.galeria.details": `
-					<li>Lead a team of Backend, Frontend, and Devops Engineers to in-house galeria.de and continue to develop and maintain it.</li>
-					<li>Worked with the various stakeholders (POs / PMS, department heads, and external contractors) to ensure the various interests and requirements and met without sacrificing performance or stability.</li>
-					<li>Worked extensively on the catalogue backend to fix many bugs and fine tune its performance.</li>
-					<li>Continuously monitored the shop's performance and reacted swiftly to fix any issues that arose (either after deployments, or during attacks or high traffic spikes).</li>
-					<li>Spent months load testing, fine tuning and preparing the shop for Black Friday / Cyber Monday to make sure the shop could deal with the increased load without any problems.</li>`,
+					<li>Led the in-house shop team from its creation: at its largest <strong>8 engineers + 6 contractors</strong>, with 2 POs and 4 testers; 7 engineers today.</li>
+					<li>Took galeria.de in-house: within 6 months grew the team from shadowing to owning major projects and cut contractor costs from <strong>~€300k to ~€100k/month</strong>, then phased contractors out entirely.</li>
+					<li>Defined how we work with the contractor, bringing everyone under my lead; handled promotion negotiations; set up on-call for the yearly November–Christmas freeze.</li>
+					<li>Put stability first: led the push for automated testing and a stable shop, a solid foundation for countless new features.</li>
+					<li>Align POs/PMs, department heads and contractors on priorities without sacrificing performance or stability.</li>
+					<li>Cut the core catalogue service's peak memory by <strong>~2/3</strong> (~200 → &lt;70 GB per pod) and fixed the leaks that forced a restart every ~2 weeks.</li>
+					<li>Made the catalogue service's startup deterministic: <strong>20–40 → ~12 min</strong>, where some starts used to hang until Kubernetes restarted them.</li>
+					<li>Lowered P99 latency of the catalogue APIs: product pages <strong>−55%</strong> (111 → 50 ms), category pages <strong>−70%</strong> (300 → 91 ms).</li>
+					<li>Load-tested and tuned the shop every year for Black Friday / Cyber Monday, and drive fixes after releases, attacks or traffic spikes.</li>`,
 				"experience.vioma.jobtitle": "Backend Developer",
 				"experience.vioma.company": "vioma GmbH",
 				"experience.vioma.duration": "6y 4m",
 				"experience.vioma.location": "Offenburg, Germany",
 				"experience.vioma.timeframe": "May 2017 - Aug 2023",
 				"experience.vioma.details": `
-					<li>Implemented, certified, and maintained API connections to Booking.com, Expedia, HRS DS and Google.</li>
-					<li>Helped migrate vioma from a fairly monolithic architecture to a deeply microservice-based architecture with currently well over 100 containers running online.</li>
-					<li>Created <i>datamanager</i> a part-ORM part-QueryBuilder Go project to allow for effortless communication with any form of persistent data storage solution (SQL database, ClickHouse warehouse, Key-Value store, etc).</li>
-					<li>Built a dashboard to allow hotels to view their most important statistics like booking volume, revenue, cancellations and average stay duration. <a href="https://www.vioma.de/de/systems/blog/release-65-wp169-124.html">Release 6.5 <i class="fa fa-external-link"></i></a> <a href="https://www.vioma.de/de/systems/blog/release-68--wp169-128.html">Release 6.8 <i class="fa fa-external-link"></i></a></li>
-					<li>Wrote an extensively detailed documentation of our APIs powered with Vuepress and custom VueJS components to render the meticulously documented nodes and attributes of every message in our API. <a href="https://cst-docs.viomassl.com/">Doc <i class="fa fa-external-link"></i></a></li>`,
+					<li>Built, certified and maintained API connections to Booking.com, Expedia, HRS DS and Google, and documented the API. <a href="https://cst-docs.viomassl.com/">Doc <i class="fa fa-external-link"></i></a></li>
+					<li>Helped migrate vioma from a monolith to 100+ microservices; created <i>datamanager</i>, a Go ORM/query builder over SQL, ClickHouse and key-value stores.</li>
+					<li>Built a statistics dashboard for vioma's ~1,500 hotels: bookings, revenue, cancellations, length of stay. <a href="https://www.vioma.de/de/systems/blog/release-65-wp169-124.html">Release 6.5 <i class="fa fa-external-link"></i></a> <a href="https://www.vioma.de/de/systems/blog/release-68--wp169-128.html">6.8 <i class="fa fa-external-link"></i></a></li>`,
 				"experience.musafir.jobtitle": "Junior Software Engineer",
 				"experience.musafir.company": "Musafir LLC",
 				"experience.musafir.duration": "3y 4m",
 				"experience.musafir.location": "Dubai, UAE",
 				"experience.musafir.timeframe": "Feb 2014 - May 2017",
 				"experience.musafir.details": `
-					<li>Worked on middleware and backend web application modules in ASP.NET for Musafir.com, an online travel agency.</li>
-					<li>Developed the ability to purchase services through the website which allows for the sale of visa services, holiday packages, event tickets, etc.</li>
+					<li>Built middleware and backend modules in ASP.NET for the online travel agency Musafir.com, incl. online sales of visa services, holiday packages and event tickets.</li>
 					<li>Outstanding Innovation Award for outstanding Innovation Day project on Automated Testing during December 2016</li>`,
-				"experience.ixo.jobtitle": "Peer Advisor",
-				"experience.ixo.company": "IXO, AUS",
-				"experience.ixo.duration": "1y 9m",
-				"experience.ixo.location": "Sharjah, UAE",
-				"experience.ixo.timeframe": "May 2012 - Jan 2014",
-				"experience.ixo.details": `
-					<li>Designed and constructed an administrative database to store, organize, and process all incoming exchange students.</li>
-					<li>Processed incoming and outgoing exchange student applications.</li>
-					<li>ISEP Ambassador of the Year 20120-2013 for growing the student exchange program at AUS. <a href="https://www.aus.edu/media/news/aus-student-employees-named-isep-ambassadors-of-the-year">Article <i class="fa fa-external-link"></i></a></li>`,
-				"experience.cnn.jobtitle": "Freelancer",
-				"experience.cnn.company": "CNN Arabic",
-				"experience.cnn.duration": "6m",
-				"experience.cnn.location": "Dubai, UAE",
-				"experience.cnn.timeframe": "Aug 2011 - Jan 2012",
-				"experience.cnn.details": `
-					<li>Created a program to comb through the roughly 36,000 articles published on arabic.cnn.com and remove any/all Shutterstock images.</li>
-					<li>Researched adapting a Content Management System (CMS) for CNNArabic to assess the viability of switching to Wordpress or Drupal vs. modifying the existing (custom) CMS.</li>`,
+				"roles.title": "Additional Roles",
+				"roles.ixo.jobtitle": "Peer Advisor",
+				"roles.ixo.company": "IXO, AUS",
+				"roles.ixo.timeframe": "May 2012 - Jan 2014",
+				"roles.ixo.details": `Built the database that managed all incoming exchange students; named ISEP Ambassador of the Year 2012-2013 for growing the exchange program. <a href="https://www.aus.edu/media/news/aus-student-employees-named-isep-ambassadors-of-the-year">Article <i class="fa fa-external-link"></i></a>`,
+				"roles.cnn.jobtitle": "Freelancer",
+				"roles.cnn.company": "CNN Arabic",
+				"roles.cnn.timeframe": "Aug 2011 - Jan 2012",
+				"roles.cnn.details": "Wrote a program that removed all Shutterstock images from ~36,000 articles on arabic.cnn.com, and evaluated WordPress and Drupal against the in-house CMS.",
 				"education.title": "Education",
 				"education.aus.title": "BSc. Computer Engineering",
 				"education.aus.name": "American University Of Sharjah, UAE",
@@ -67,13 +61,17 @@
 				"education.uvm.title": "Semester Abroad",
 				"education.uvm.name": "University of Vermont, USA",
 				"education.uvm.timeframe": "Jan 2012 - May 2012",
-				"technical.title": "Technical Skills",
-				"technical.excellent.title": "Excellent programming skills",
-				"technical.excellent.details": "Golang | Python | PHP | JavaScript | VueJS | Vuepress | CSS | Docker | SQL | HTML | C/C++ | RegEx",
-				"technical.basic.title": "Basic programming skills",
-				"technical.basic.details": "React | Ruby | Java | C#/ASP.Net",
-				"technical.comfortable.title": "Very comfortable using",
-				"technical.comfortable.details": "Github/Gitlab | Git | Kubernetes | MongoDB | Grafana | Cloudflare | Postman | Jira/Confluence | Visual Studio Code | Elasticsearch | Kibana | SVN",
+				"technical.title": "Skills",
+				"technical.leadership.title": "Leadership",
+				"technical.leadership.details": "Hiring & promotions | On-call & incident management | Peak-traffic planning | Stakeholder & vendor management",
+				"technical.programming.title": "Programming",
+				"technical.programming.details": "Go | TypeScript/JavaScript | Python | PHP | SQL | Vue",
+				"technical.platform.title": "Platform",
+				"technical.platform.details": "Kubernetes | Helm | Docker | AWS | Cloudflare",
+				"technical.data.title": "Data",
+				"technical.data.details": "MongoDB/DocumentDB | ClickHouse | Elasticsearch",
+				"technical.observability.title": "Observability",
+				"technical.observability.details": "Prometheus | Grafana | Kibana | Profiling (pprof)",
 				"languages.title": "Languages",
 				"languages.details": `
 					<li>English - Fluent</li>
@@ -81,66 +79,58 @@
 					<li>Arabic - Fluent</li>`,
 				"other.title": "Other",
 				"other.details": `
-					<li>Permanent resident in Germany</li>
-					<li>DOB 21.04.1992</li>
+					<li>German citizen</li>
 					<li>Avid boardgamer (BGG <a href="https://boardgamegeek.com/user/mrizk">@mrizk</a>), organized weekly gamenights in the office after work.</li>
 					<li>Hugely enjoy camping, going on hikes and exploring the Black Forest.</li>`,
-				"lastupdated": "Last updated Nov 2024",
+				"lastupdated": "Last updated Dec 2026",
 			}
 			const DE = {
 				"address": `
-					+49 176 56757060<br/>
 					Mannheim,<br/>
 					Deutschland`,
+				"profile": "Engineering Lead mit 13 Jahren Erfahrung in E-Commerce und Reise-Tech (SaaS und Direct-to-Consumer). Baute das Team auf, das galeria.de ins Haus geholt hat, und leite es mit Stabilität an erster Stelle als solides Fundament für alles Weitere. Suche eine mindestens ebenso fordernde Rolle mit einer Mission, hinter der ich voll stehen kann: etwas Größeres als E-Commerce.",
 				"experience.title": "Berufserfahrung",
 				"experience.galeria.jobtitle": "Lead Software Ingenieur",
 				"experience.galeria.company": "GALERIA S.à r.l. & Co. KG",
-				"experience.galeria.duration": "1j+",
-				"experience.galeria.location": "Essen, Deutschland",
+				"experience.galeria.duration": "3j+",
+				"experience.galeria.location": "Düsseldorf, Deutschland",
 				"experience.galeria.timeframe": "Sept 2023 - heute",
 				"experience.galeria.details": `
-					<li>Leite ein Team aus Backend-, Frontend- und DevOps-Ingenieuren zur In-Housing von galeria.de um es weiter zu warten und entwickeln.</li>
-					<li>Arbeitete mit verschiedenen Stakeholdern (POs/PMS, Abteilungsleitern und externen Dienstleistern) zusammen, um sicherzustellen, dass die unterschiedlichen Interessen und Anforderungen erfüllt werden, ohne dabei Performance oder Stabilität zu beeinträchtigen.</li>
-					<li>Umfangreiche Arbeit am Katalog-Backend, um viele Fehler zu beheben und die Leistung zu optimieren.</li>
-					<li>Die Leistung des Shops wurde kontinuierlich überwacht und alle auftretenden Probleme wurden umgehend behoben (entweder nach Releases oder während Angriffen oder hohen Traffic-Spikes).</li>
-					<li>Monatelang wurden Load-Tests durchgeführt, Fine-Tuning vorgenommen und der Shop auf den Black Friday/Cyber Monday vorbereitet, um sicherzustellen, dass der Shop die erhöhte Load problemlos bewältigen kann.</li>`,
+					<li>Leite das Shop-Team seit seiner Gründung: in der Spitze <strong>8 Entwickler + 6 externe</strong>, 2 POs, 4 Tester; heute 7 Entwickler.</li>
+					<li>galeria.de ins Haus geholt: in 6 Monaten wuchs das Team vom Zuschauen zu eigenen Großprojekten, die externen Kosten sanken von <strong>~300k € auf ~100k € pro Monat</strong>; danach lösten wir den Dienstleister ganz ab.</li>
+					<li>Legte die Zusammenarbeit mit dem Dienstleister fest und holte alle unter meine Leitung; verhandelte Beförderungen; baute die Rufbereitschaft für den jährlichen Freeze (Nov.–Weihnachten) auf.</li>
+					<li>Stabilität zuerst: trieb automatisierte Tests und einen stabilen Shop voran, als solides Fundament für unzählige neue Features.</li>
+					<li>Stimme Prioritäten mit POs/PMs, Abteilungsleitern und Dienstleistern ab, ohne Performance oder Stabilität zu opfern.</li>
+					<li>Spitzen-Speicherbedarf des zentralen Katalog-Services um <strong>~2/3</strong> gesenkt (~200 → &lt;70 GB pro Pod) und die Memory Leaks behoben, die alle ~2 Wochen einen Neustart erzwangen.</li>
+					<li>Start des Katalog-Services deterministisch gemacht: <strong>20–40 → ~12 Min.</strong>; früher hingen manche Starts bis zum Neustart.</li>
+					<li>P99-Latenz der Katalog-APIs gesenkt: Produktseiten <strong>−55 %</strong> (111 → 50 ms), Kategorieseiten <strong>−70 %</strong> (300 → 91 ms).</li>
+					<li>Jährliche Lasttests und Tuning für Black Friday / Cyber Monday; treibe Fixes nach Releases, bei Angriffen oder Traffic-Spitzen voran.</li>`,
 				"experience.vioma.jobtitle": "Backend Entwickler",
 				"experience.vioma.company": "vioma GmbH",
 				"experience.vioma.duration": "6j 4m",
 				"experience.vioma.location": "Offenburg, Deutschland",
 				"experience.vioma.timeframe": "Mai 2017 - Aug 2023",
 				"experience.vioma.details": `
-					<li>Implementierte, zertifizierte und gewartete API-Verbindungen zu Booking.com, Expedia, HRS DS und Google.</li>
-					<li>Half vioma von einer ziemlich monolithischen Architektur zu einer stark auf Microservices basierenden Architektur zu migrieren, in der derzeit weit über 100 Container online laufen.</li>
-					<li>Erstellte <i>datamanager</i>, ein teils ORM teils QueryBuilder Go-Projekt, um eine mühelose Kommunikation mit jeder Form von persistenter Datenspeicherlösung (SQL-Datenbank, ClickHouse-Warehouse, Key-Value Store usw.) zu ermöglichen.</li>
-					<li>Baute ein Dashboard, damit Hotels ihre wichtigsten Statistiken wie Buchungsvolumen, Umsatz, Stornierungen und durchschnittliche Aufenthaltsdauer einsehen können. <a href="https://www.vioma.de/de/systems/blog/release-65-wp169-124.html">Release 6.5 <i class="fa fa-external-link"></i></a> <a href="https://www.vioma.de/de/systems/blog/release-68--wp169-128.html">Release 6.8 <i class="fa fa-external-link"></i></a></li>
-					<li>Schrieb eine ausführliche Dokumentation unserer APIs, die auf Vuepress und eigenen VueJS-Komponenten basieren, um die sorgfältig dokumentierten Nodes/Attribute jeder Nachricht in unserer API darzustellen. <a href="https://cst-docs.viomassl.com/">Doc <i class="fa fa-external-link"></i></a></li>`,
+					<li>Baute, zertifizierte und wartete API-Verbindungen zu Booking.com, Expedia, HRS DS und Google und dokumentierte die API. <a href="https://cst-docs.viomassl.com/">Doc <i class="fa fa-external-link"></i></a></li>
+					<li>Half vioma vom Monolithen zu über 100 Microservices zu migrieren; erstellte <i>datamanager</i>, einen Go-ORM/Query-Builder für SQL, ClickHouse und Key-Value Stores.</li>
+					<li>Baute ein Statistik-Dashboard für die ~1.500 Hotels von vioma: Buchungen, Umsatz, Stornierungen, Aufenthaltsdauer. <a href="https://www.vioma.de/de/systems/blog/release-65-wp169-124.html">Release 6.5 <i class="fa fa-external-link"></i></a> <a href="https://www.vioma.de/de/systems/blog/release-68--wp169-128.html">6.8 <i class="fa fa-external-link"></i></a></li>`,
 				"experience.musafir.jobtitle": "Junior Software Ingenieur",
 				"experience.musafir.company": "Musafir LLC",
 				"experience.musafir.duration": "3j 4m",
 				"experience.musafir.location": "Dubai, VAE",
 				"experience.musafir.timeframe": "Feb 2014 - Mai 2017",
 				"experience.musafir.details": `
-					<li>Arbeitete an Middleware-/Backend-Web-App-Modulen in ASP.NET für Musafir.com, einem Online-Reisebüro.</li>
-					<li>Entwickelte eine Lösung, um Dienstleistungen über die Website erwerben zu können, was den Verkauf von Visa-Dienstleistungen, Urlaubspaketen, usw. ermöglicht.</li>
+					<li>Entwickelte Middleware- und Backend-Module in ASP.NET für das Online-Reisebüro Musafir.com, u. a. den Online-Verkauf von Visa-Dienstleistungen, Urlaubspaketen und Event-Tickets.</li>
 					<li>Outstanding Innovation Award für herausragendes Innovation Day-Projekt zum Thema automatisiertes Testen im Dezember 2016</li>`,
-				"experience.ixo.jobtitle": "Peer Advisor",
-				"experience.ixo.company": "IXO, AUS",
-				"experience.ixo.duration": "1j 9m",
-				"experience.ixo.location": "Sharjah, VAE",
-				"experience.ixo.timeframe": "Mai 2012 - Jan 2014",
-				"experience.ixo.details": `
-					<li>Entwurf und Aufbau einer Verwaltungsdatenbank zur Speicherung, Organisation und Verarbeitung aller ankommenden Austauschstudenten.</li>
-					<li>Bearbeitete ein/-ausgehender Bewerbungen für Austauschstudierende.</li>
-					<li>ISEP-Botschafter des Jahres 20120-2013 für den Ausbau des Studentenaustauschprogramms an der AUS. <a href="https://www.aus.edu/media/news/aus-student-employees-named-isep-ambassadors-of-the-year">Article <i class="fa fa-external-link"></i></a></li>`,
-				"experience.cnn.jobtitle": "Freelancer",
-				"experience.cnn.company": "CNN Arabic",
-				"experience.cnn.duration": "6m",
-				"experience.cnn.location": "Dubai, VAE",
-				"experience.cnn.timeframe": "Aug 2011 - Jan 2012",
-				"experience.cnn.details": `
-					<li>Erstellte ein Programm, um die etwa 36.000 auf arabic.cnn.com veröffentlichten Artikel zu durchsuchen und alle Shutterstock-Bilder zu entfernen.</li>
-					<li>Recherchierte die Anpassung eines Content-Management-Systems (CMS) für CNNArabic, um die Machbarkeit eines Wechsels zu Wordpress oder Drupal im Vergleich zu einer Änderung des vorhandenen (eigenen) CMS zu bewerten.</li>`,
+				"roles.title": "Weitere Tätigkeiten",
+				"roles.ixo.jobtitle": "Peer Advisor",
+				"roles.ixo.company": "IXO, AUS",
+				"roles.ixo.timeframe": "Mai 2012 - Jan 2014",
+				"roles.ixo.details": `Baute die Datenbank zur Verwaltung aller ankommenden Austauschstudierenden; ISEP-Botschafter des Jahres 2012-2013 für den Ausbau des Austauschprogramms. <a href="https://www.aus.edu/media/news/aus-student-employees-named-isep-ambassadors-of-the-year">Artikel <i class="fa fa-external-link"></i></a>`,
+				"roles.cnn.jobtitle": "Freelancer",
+				"roles.cnn.company": "CNN Arabic",
+				"roles.cnn.timeframe": "Aug 2011 - Jan 2012",
+				"roles.cnn.details": "Schrieb ein Programm, das alle Shutterstock-Bilder aus ~36.000 Artikeln auf arabic.cnn.com entfernte, und bewertete WordPress und Drupal gegenüber dem eigenen CMS.",
 				"education.title": "Studium",
 				"education.aus.title": "BSc. Computer Engineering",
 				"education.aus.name": "American University Of Sharjah, VAE",
@@ -148,13 +138,17 @@
 				"education.uvm.title": "Semester im Ausland",
 				"education.uvm.name": "University of Vermont, USA",
 				"education.uvm.timeframe": "Jan 2012 - Mai 2012",
-				"technical.title": "Technische Kenntnisse",
-				"technical.excellent.title": "Ausgezeichnete Programmierkenntnisse",
-				"technical.excellent.details": "Golang | Python | PHP | JavaScript | VueJS | Vuepress | CSS | Docker | SQL | HTML | C/C++ | RegEx",
-				"technical.basic.title": "Gute Programmierkenntnisse",
-				"technical.basic.details": "React | Ruby | Java | C#/ASP.Net",
-				"technical.comfortable.title": "Starke Erfahrung",
-				"technical.comfortable.details": "Github/Gitlab | Git | Kubernetes | MongoDB | Grafana | Cloudflare | Postman | Jira/Confluence | Visual Studio Code | Elasticsearch | Kibana | SVN",
+				"technical.title": "Kenntnisse",
+				"technical.leadership.title": "Führung",
+				"technical.leadership.details": "Recruiting & Beförderungen | On-Call & Incidents | Peak-Planung | Stakeholder- & Dienstleistermanagement",
+				"technical.programming.title": "Programmierung",
+				"technical.programming.details": "Go | TypeScript/JavaScript | Python | PHP | SQL | Vue",
+				"technical.platform.title": "Plattform",
+				"technical.platform.details": "Kubernetes | Helm | Docker | AWS | Cloudflare",
+				"technical.data.title": "Daten",
+				"technical.data.details": "MongoDB/DocumentDB | ClickHouse | Elasticsearch",
+				"technical.observability.title": "Observability",
+				"technical.observability.details": "Prometheus | Grafana | Kibana | Profiling (pprof)",
 				"languages.title": "Sprachkenntnisse",
 				"languages.details": `
 					<li>English - Fließend</li>
@@ -162,11 +156,10 @@
 					<li>Arabic - Fließend</li>`,
 				"other.title": "Zusätzlich",
 				"other.details": `
-					<li>Niederlassungserlaubnis in Deutschland</li>
-					<li>Geburtsdatum 21.04.1992</li>
+					<li>Deutsche Staatsbürgerschaft</li>
 					<li>Leidenschaftlicher Brettspieler (BGG <a href="https://boardgamegeek.com/user/mrizk">@mrizk</a>), organisierte wöchentliche Spieleabende im Büro nach der Arbeit.</li>
 					<li>Campen, Wandern und Erkunden des Schwarzwalds machen mir großen Spaß.</li>`,
-				"lastupdated": "Zuletzt aktualisiert im Nov 2024",
+				"lastupdated": "Zuletzt aktualisiert im Dez 2026",
 			}
 			function translate(lang) {
 				if (lang === undefined) { // read from storage
@@ -215,6 +208,7 @@
 				</div>
 			</div>
 			<div class="content">
+				<p id="profile" class="profile"></p>
 				<div class="circle circle-top"></div>
 				<div class="experience column left">
 					<div id="experience.title" class="title"></div>
@@ -255,30 +249,15 @@
 						<ul id="experience.musafir.details"></ul>
 					</div>
 				</div>
-				<div class="experience2 column right">
+				<div class="roles column right">
+					<div id="roles.title" class="title"></div>
 					<div class="section">
-						<div class="heading">
-							<div class="logo">
-								<a href="https://www.aus.edu/ixo"><img src="./img/AUS_Emblem.png" alt="AUS Logo"></a>
-							</div>
-							<div class="labels">
-								<span id="experience.ixo.jobtitle" class="subtitle"></span><a id="experience.ixo.company" class="company" href="https://www.aus.edu/ixo"></a><span id="experience.ixo.duration" class="duration"></span><br/>
-								<span id="experience.ixo.location" class="location"></span><span id="experience.ixo.timeframe" class="timeframe"></span>
-							</div>
-						</div>
-						<ul id="experience.ixo.details"></ul>
+						<span id="roles.ixo.jobtitle" class="subtitle"></span><a id="roles.ixo.company" class="company" href="https://www.aus.edu/ixo"></a><span id="roles.ixo.timeframe" class="timeframe"></span>
+						<p id="roles.ixo.details"></p>
 					</div>
 					<div class="section">
-						<div class="heading">
-							<div class="logo">
-								<a href="https://arabic.cnn.com/"><img src="./img/CNN_Logo.jpeg" alt="CNN Logo"></a>
-							</div>
-							<div class="labels">
-								<span id="experience.cnn.jobtitle" class="subtitle"></span><a id="experience.cnn.company" class="company" href="https://arabic.cnn.com/"></a><span id="experience.cnn.duration" class="duration"></span><br/>
-								<span id="experience.cnn.location" class="location"></span><span id="experience.cnn.timeframe" class="timeframe"></span>
-							</div>
-						</div>
-						<ul id="experience.cnn.details"></ul>
+						<span id="roles.cnn.jobtitle" class="subtitle"></span><a id="roles.cnn.company" class="company" href="https://arabic.cnn.com/"></a><span id="roles.cnn.timeframe" class="timeframe"></span>
+						<p id="roles.cnn.details"></p>
 					</div>
 				</div>
 				<div class="education column right">
@@ -295,19 +274,31 @@
 				<div class="technical column right">
 					<div id="technical.title" class="title"></div>
 					<div class="section">
-						<span id="technical.excellent.title" class="subtitle"></span>
+						<span id="technical.leadership.title" class="subtitle"></span>
 						<ul class="skills">
-							<li id="technical.excellent.details"></li>
+							<li id="technical.leadership.details"></li>
 						</ul>
-						<span id="technical.basic.title" class="subtitle"></span>
+						<span id="technical.programming.title" class="subtitle"></span>
 						<ul class="skills">
-							<li id="technical.basic.details"></li>
+							<li id="technical.programming.details"></li>
 						</ul>
-						<span id="technical.comfortable.title" class="subtitle"></span>
+						<span id="technical.platform.title" class="subtitle"></span>
 						<ul class="skills">
-							<li id="technical.comfortable.details"></li>
+							<li id="technical.platform.details"></li>
 						</ul>
-						<span id="languages.title" class="subtitle"></span>
+						<span id="technical.data.title" class="subtitle"></span>
+						<ul class="skills">
+							<li id="technical.data.details"></li>
+						</ul>
+						<span id="technical.observability.title" class="subtitle"></span>
+						<ul class="skills">
+							<li id="technical.observability.details"></li>
+						</ul>
+					</div>
+				</div>
+				<div class="spoken column right">
+					<div id="languages.title" class="title"></div>
+					<div class="section">
 						<ul id="languages.details" class="skills"></ul>
 					</div>
 				</div>

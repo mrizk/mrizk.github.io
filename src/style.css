@@ -1,6 +1,9 @@
 :root{
-    --primary-color: #121432;
-    --secondary-color: #fdf8ee;
+    --primary-color: #1c1c1a;
+    --secondary-color: #faf9f6;
+    --accent-color: #a9472b;
+    --rule-color: #d9d5cc;
+    --muted-color: #8a867e;
 }
 
 @page {
@@ -52,8 +55,10 @@ body{
 }
 .name{
     grid-area: name;
-    font-weight: 700;
-    font-size: 40px;
+    font-family: Fraunces, Georgia, serif;
+    font-weight: 600;
+    font-size: 34px;
+    white-space: nowrap;
     text-transform: uppercase;
 }
 .contact{
@@ -85,23 +90,38 @@ body{
     height: 996px;
     display: grid;
     grid-template-columns: 50% 50%;
-    grid-template-rows: min-content auto auto auto auto min-content min-content;
+    grid-template-rows: min-content min-content auto auto auto auto auto min-content min-content;
     align-self: stretch;
-    grid-template-areas: 
+    grid-template-areas:
+        "profile profile"
         "circletop circletop"
-        "experience experience2"
+        "experience roles"
         "experience education"
         "experience technical"
+        "experience spoken"
         "experience additional"
         "circlebottom circlebottom"
         "lastupdated lastupdated";
     background: var(--secondary-color);
 }
+.profile{
+    grid-area: profile;
+    margin: 0;
+    padding: 12px 20px 2px;
+    font-size: 13px;
+    line-height: 1.5;
+}
 .experience{
     grid-area: experience;
 }
-.experience2{
-    grid-area: experience2;
+.roles{
+    grid-area: roles;
+}
+.roles .section {
+    margin-bottom: 8px;
+}
+.roles p {
+    margin: 4px 0 0;
 }
 .education{
     grid-area: education;
@@ -111,6 +131,9 @@ body{
 }
 .technical{
     grid-area: technical;
+}
+.spoken{
+    grid-area: spoken;
 }
 ul.skills {
     display: flex;
@@ -127,7 +150,7 @@ ul.skills {
     text-align: right;
 }
 .last-updated span{
-    color: #d2c5ae;
+    color: var(--muted-color);
     font-weight: 300;
     margin-right: 2px;
 }
@@ -135,11 +158,21 @@ ul.skills {
     padding-bottom: 0;
 }
 .title {
+    font-family: Fraunces, Georgia, serif;
     font-size: 20px;
-    font-weight: 700;
+    font-weight: 600;
+    letter-spacing: 0.04em;
     text-transform: uppercase;
-    padding-top: 10px;
-    padding-bottom: 10px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+.title::after {
+    content: "";
+    display: block;
+    width: 28px;
+    height: 2px;
+    margin-top: 4px;
+    background: var(--accent-color);
 }
 .subtitle {
     text-transform: uppercase;
@@ -165,16 +198,16 @@ ul.skills {
     padding: 0px 20px;
 }
 .left {
-    border-right: 1px solid var(--primary-color);
+    border-right: 1px solid var(--rule-color);
 }
 .right {
-    border-left: 1px solid var(--primary-color);
+    border-left: 1px solid var(--rule-color);
 }
 .circle {
     border-radius: 50%;
     width: 15px;
     height: 15px;
-    border: 2px solid var(--primary-color);
+    border: 2px solid var(--accent-color);
     margin: 5px auto;
 }
 .circle-top {
@@ -209,7 +242,7 @@ ul.skills {
     list-style: none;
 }
 .section ul li {
-    padding-bottom: 5px;
+    padding-bottom: 4px;
 }
 .section ul li::before{
     content: "\26AC"; 
@@ -229,6 +262,9 @@ ul.skills {
     text-decoration: none;
     color: var(--primary-color);
 }
+.section strong {
+    color: var(--accent-color);
+}
 .footer {
     height: 60px;
 }
@@ -243,6 +279,13 @@ ul.skills {
         display: flex;
         flex-direction: column;
         overflow: hidden;
+    }
+    /* Browsers drop backgrounds unless "background graphics" is ticked, so the header can't rely on the dark band. */
+    body {
+        background: var(--secondary-color);
+    }
+    .header-infos, .header-infos a {
+        color: var(--primary-color);
     }
     .header {
         padding: 10px;
