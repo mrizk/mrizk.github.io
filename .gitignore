@@ -1,0 +1,10 @@
+.*
+/tmp/
+
+### Git ###
+!.gitkeep
+!.gitignore
+!.gitattributes
+
+### GitHub ###
+!.github/
